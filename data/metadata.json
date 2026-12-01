@@ -1,11 +1,11 @@
 {
   "hdfc-mid-cap-fund-direct-growth": {
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "scrape_date": "2026-11-30",
+    "scrape_date": "2026-12-01",
     "chunk_count": 23,
     "scheme_name": "HDFC Mid Cap Fund Direct Growth",
     "type": "web",
-    "last_updated": "2026-11-30T10:49:37.850715Z",
+    "last_updated": "2026-12-01T18:25:33.542706Z",
     "fields_found": {
       "expense_ratio": "0.73%",
       "exit_load": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
@@ -19,11 +19,11 @@
   },
   "hdfc-small-cap-fund-direct-growth": {
     "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-    "scrape_date": "2026-11-30",
-    "chunk_count": 24,
+    "scrape_date": "2026-12-01",
+    "chunk_count": 25,
     "scheme_name": "HDFC Small Cap Fund Direct Growth",
     "type": "web",
-    "last_updated": "2026-11-30T10:49:44.663320Z",
+    "last_updated": "2026-12-01T18:25:40.184519Z",
     "fields_found": {
       "expense_ratio": "0.79%",
       "exit_load": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
@@ -31,17 +31,17 @@
       "min_lumpsum": "100",
       "risk": "Very High Risk",
       "benchmark": "BSE 250 SmallCap Total Return Index",
-      "fund_manager": "Dhruv Muchhal",
+      "fund_manager": "Chirag Setalvad",
       "category": "Equity Small Cap"
     }
   },
   "hdfc-gold-etf-fund-of-fund-direct-plan-growth": {
     "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-    "scrape_date": "2026-11-30",
+    "scrape_date": "2026-12-01",
     "chunk_count": 18,
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
     "type": "web",
-    "last_updated": "2026-11-30T10:49:52.232424Z",
+    "last_updated": "2026-12-01T18:25:45.766147Z",
     "fields_found": {
       "expense_ratio": "0.20%",
       "exit_load": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
@@ -53,11 +53,11 @@
   },
   "hdfc-large-cap-fund-direct-growth": {
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "scrape_date": "2026-11-30",
+    "scrape_date": "2026-12-01",
     "chunk_count": 21,
     "scheme_name": "HDFC Large Cap Fund Direct Growth",
     "type": "web",
-    "last_updated": "2026-11-30T10:49:59.116913Z",
+    "last_updated": "2026-12-01T18:25:51.796482Z",
     "fields_found": {
       "expense_ratio": "0.99%",
       "exit_load": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
@@ -71,11 +71,11 @@
   },
   "hdfc-elss-tax-saver-fund-direct-plan-growth": {
     "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-    "scrape_date": "2026-11-30",
+    "scrape_date": "2026-12-01",
     "chunk_count": 23,
     "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
     "type": "web",
-    "last_updated": "2026-11-30T10:50:06.397990Z",
+    "last_updated": "2026-12-01T18:25:58.217511Z",
     "fields_found": {
       "expense_ratio": "1.18%",
       "exit_load": "A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.",
